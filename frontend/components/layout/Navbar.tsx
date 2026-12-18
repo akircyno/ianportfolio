@@ -2,9 +2,12 @@
 
 import { useEffect, useState } from "react";
 
-const navItems = ["About", "Work", "Skills", "Services", "Contact"];
+const navItems = ["Videos", "Design", "About", "Process", "Work", "Contact"];
 
 const navHrefByItem: Record<string, string> = {
+  Videos: "#videos",
+  Design: "#design",
+  Process: "#process",
   About: "#about",
   Work: "#work",
   Skills: "#skills",
@@ -63,7 +66,7 @@ export default function Navbar() {
           </div>
 
           {/* Desktop Nav */}
-          <nav className="hidden gap-10 text-sm font-medium tracking-wide md:flex">
+          <nav aria-label="Main navigation" className="hidden gap-5 text-sm font-medium tracking-wide md:flex lg:gap-8">
             {navItems.map((item) => (
               <a
                 key={item}
@@ -80,7 +83,7 @@ export default function Navbar() {
           <button
             type="button"
             onClick={() => setIsMenuOpen((open) => !open)}
-            aria-expanded={isMenuOpen}
+            aria-controls="mobile-navigation" aria-expanded={isMenuOpen}
             aria-label={isMenuOpen ? "Close navigation menu" : "Open navigation menu"}
             className="rounded-full border border-[#1E1E2E] bg-[#111118] p-3 text-[#00F5FF] transition-colors hover:border-[#00F5FF] hover:shadow-[0_0_12px_rgba(0,245,255,0.3)] md:hidden"
           >
@@ -121,7 +124,7 @@ export default function Navbar() {
             className="fixed inset-0 z-[90] bg-[#0A0A0F]/60 backdrop-blur-sm md:hidden"
           />
           <nav
-            aria-label="Mobile navigation"
+            id="mobile-navigation" aria-label="Mobile navigation"
             className="fixed left-0 top-20 z-[100] w-full border-b border-[#1E1E2E] bg-[#0A0A0F] px-6 pb-6 pt-4 shadow-[0_20px_50px_rgba(0,0,0,0.5)] md:hidden"
           >
             <div className="flex flex-col gap-2">

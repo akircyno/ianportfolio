@@ -8,6 +8,9 @@ const FACEBOOK_URL = "https://www.facebook.com/rcyaquinoian";
 const LINKEDIN_URL = "https://www.linkedin.com/in/ian-aquino-170081374/";
 
 const sitemap = [
+  { label: "Videos", href: "#videos" },
+  { label: "Design", href: "#design" },
+  { label: "Process", href: "#process" },
   { label: "About", href: "#about" },
   { label: "Work", href: "#work" },
   { label: "Skills", href: "#skills" },
@@ -41,7 +44,7 @@ export default function Contact() {
             </span>
           </h2>
           <p className="mx-auto max-w-xl text-base leading-relaxed text-[#64748B]">
-            Have a project in mind or want to collaborate? I&apos;d love to hear from you.
+            Have a creative brief, a production role, or a workflow to build? I&apos;d love to hear from you.
           </p>
         </div>
 
@@ -51,7 +54,7 @@ export default function Contact() {
             <a href={`mailto:${EMAIL}`} className="text-sm font-medium text-[#E2E8F0] transition-colors hover:text-[#00F5FF]">
               {EMAIL}
             </a>
-            <button type="button" onClick={handleCopyEmail} className="mt-3 flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-[#00F5FF] transition-opacity hover:opacity-70">
+            <button type="button" onClick={handleCopyEmail} className="mt-3 flex min-h-11 items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-[#00F5FF] transition-opacity hover:opacity-70">
               {copied ? "Copied!" : "Copy"} <CopyIcon />
             </button>
           </ContactCard>
@@ -84,7 +87,7 @@ export default function Contact() {
             <p className="text-lg font-black uppercase tracking-widest text-[#E2E8F0]">
               Ira<span className="text-[#00F5FF]" style={{ textShadow: "0 0 10px rgba(0,245,255,0.6)" }}>.dev</span>
             </p>
-            <p className="mt-1 text-xs text-[#64748B]">Graphic Designer · UI/UX Designer · Web Developer · Influencer Coordinator</p>
+            <p className="mt-1 text-xs text-[#64748B]">AI Creative Specialist · Video Creator · Graphic Designer · Automation Developer</p>
           </div>
           <nav className="flex flex-wrap justify-center gap-6 text-xs font-medium text-[#64748B]">
             {sitemap.map((link) => (

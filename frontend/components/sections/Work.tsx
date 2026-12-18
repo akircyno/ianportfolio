@@ -87,10 +87,10 @@ export default function Work() {
       <div className="mx-auto w-full max-w-7xl">
         <div className="mb-12">
           <p className="mb-4 text-xs font-bold uppercase tracking-[0.3em] text-[#00F5FF]">
-            Portfolio
+            07 / Development
           </p>
           <h2 className="text-4xl font-black uppercase leading-tight tracking-tight text-[#E2E8F0] md:text-5xl">
-            Featured{" "}
+            Web{" "}
             <span
               className="text-[#00F5FF]"
               style={{ textShadow: "0 0 20px rgba(0,245,255,0.4)" }}
@@ -99,7 +99,7 @@ export default function Work() {
             </span>
           </h2>
           <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#64748B] md:text-base">
-            Selected web applications and client projects built with modern web technologies.
+            The technical foundation behind my creative practice: selected websites and applications.
           </p>
         </div>
 
@@ -108,7 +108,7 @@ export default function Work() {
             <button
               key={tab.value}
               type="button"
-              onClick={() => setActiveTab(tab.value)}
+              aria-pressed={activeTab === tab.value} onClick={() => setActiveTab(tab.value)}
               className={`rounded-full px-5 py-2 text-xs font-bold uppercase tracking-widest transition-all duration-200 ${
                 activeTab === tab.value
                   ? "bg-[#00F5FF] text-[#0A0A0F] shadow-[0_0_16px_rgba(0,245,255,0.4)]"
@@ -148,7 +148,7 @@ function WorkCard({ item }: { item: WorkItem }) {
           alt={item.title}
           fill
           sizes="(min-width: 1024px) 50vw, (min-width: 640px) 50vw, 100vw"
-          className="object-cover transition-transform duration-500 group-hover:scale-105"
+          className="object-contain transition-transform duration-500 motion-safe:group-hover:scale-[1.015]"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#111118]/80 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
         <div

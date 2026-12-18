@@ -1,0 +1,328 @@
+{
+  "videos": [
+    {
+      "folder": "Other Video Editing",
+      "file": "car103.mp4",
+      "id": "automotive-after-dark",
+      "title": "Automotive / After dark",
+      "category": "AI video",
+      "kind": "Cinematic showcase",
+      "description": "A night-driving edit with autumn color, low camera angles, close-up details, and moving shots.",
+      "posterTime": 1.8
+    },
+    {
+      "folder": "Other Video Editing",
+      "file": "car102.mp4",
+      "id": "automotive-in-motion",
+      "title": "Automotive / In motion",
+      "category": "AI video",
+      "kind": "Cinematic showcase",
+      "description": "Road sequences, detail shots, and night scenes brought together with expressive typography.",
+      "posterTime": 16
+    },
+    {
+      "folder": "Other Video Editing",
+      "file": "car101.mp4",
+      "id": "automotive-obsession",
+      "title": "Automotive / Obsession",
+      "category": "AI video",
+      "kind": "Cinematic showcase",
+      "description": "Bold lettering and automotive compositions across changing locations and light.",
+      "posterTime": 8
+    },
+    {
+      "folder": "Other Video Editing",
+      "file": "with sound.mp4",
+      "id": "iris-selene-birthday",
+      "title": "Iris Selene / Birthday film",
+      "category": "AI video",
+      "kind": "Motion storytelling",
+      "description": "A tropical birthday invitation with illustrated characters, animated lettering, and coordinated transitions.",
+      "posterTime": 8
+    },
+    {
+      "folder": "Other Video Editing",
+      "file": "Pinned Raw to Reel Promo.mp4",
+      "id": "pinned-raw-to-reel",
+      "title": "Pinned / Raw to reel",
+      "category": "AI video",
+      "kind": "AI-assisted promo",
+      "description": "A vertical promotional edit combining creator footage, layered graphics, and on-screen text.",
+      "posterTime": 6
+    },
+    {
+      "folder": "Other Video Editing",
+      "file": "Mattia Yousif Big Mistake Promo Edit.mp4",
+      "id": "mattia-yousif-promo",
+      "title": "Mattia Yousif / A big mistake",
+      "category": "AI video",
+      "kind": "AI-assisted promo",
+      "description": "A talking-head promotional edit with prominent headlines and timed subtitles.",
+      "posterTime": 2
+    },
+    {
+      "folder": "Marketing Videos",
+      "file": "Pinned Meet Pinned Brand Reel.mp4",
+      "id": "pinned-meet-the-brand",
+      "title": "Pinned / Meet the brand",
+      "category": "Brand & marketing",
+      "kind": "Brand introduction",
+      "description": "A curtain reveal, coordinated typography, and a warm visual palette introduce the brand.",
+      "posterTime": 4
+    },
+    {
+      "folder": "Marketing Videos",
+      "file": "Pinned Introducing Reel With Song.mp4",
+      "id": "pinned-introducing",
+      "title": "Pinned / Introducing",
+      "category": "Brand & marketing",
+      "kind": "Social media reel",
+      "description": "A short brand reveal with restrained typography and a consistent color direction.",
+      "posterTime": 4
+    },
+    {
+      "folder": "Marketing Videos",
+      "file": "Pinned Keyboard Shortcuts Reel Final v2.mp4",
+      "id": "pinned-keyboard-shortcuts",
+      "title": "Pinned / Keyboard shortcuts",
+      "category": "Brand & marketing",
+      "kind": "Social media reel",
+      "description": "A keyboard-led visual concept using close-up compositions and short text reveals.",
+      "posterTime": 5
+    },
+    {
+      "folder": "Marketing Videos",
+      "file": "Pinned Restaurant Feed Inspo Reel With Song v2.mp4",
+      "id": "pinned-restaurant-feed",
+      "title": "Pinned / Restaurant feed",
+      "category": "Brand & marketing",
+      "kind": "Creative showcase",
+      "description": "Food imagery and a coordinated feed layout presented in motion.",
+      "posterTime": 4
+    },
+    {
+      "folder": "Marketing Videos",
+      "file": "Pinned This Is What We Do Reel With Sound.mp4",
+      "id": "pinned-what-we-do",
+      "title": "Pinned / What we do",
+      "category": "Brand & marketing",
+      "kind": "Social media reel",
+      "description": "A concise brand message presented through lifestyle imagery and on-screen copy.",
+      "posterTime": 2
+    },
+    {
+      "folder": "Marketing Videos",
+      "file": "Make Every Visit Count.mp4",
+      "id": "make-every-visit-count",
+      "title": "Make every visit count",
+      "category": "Brand & marketing",
+      "kind": "Educational video",
+      "description": "A speaker-led educational edit with supporting graphics and subtitles.",
+      "posterTime": 3
+    },
+    {
+      "folder": "Marketing Videos",
+      "file": "Must have for cold days.mp4",
+      "id": "must-have-for-cold-days",
+      "title": "Must-have for cold days",
+      "category": "Brand & marketing",
+      "kind": "Educational video",
+      "description": "A short speaker-led edit with contextual visual elements and timed subtitles.",
+      "posterTime": 3
+    },
+    {
+      "folder": "Marketing Videos",
+      "file": "Posted (8-25-26) You don’t need to be rich.mp4",
+      "id": "you-dont-need-to-be-rich",
+      "title": "You don't need to be rich",
+      "category": "Brand & marketing",
+      "kind": "Educational video",
+      "description": "An educational social edit with question-led framing and on-screen captions.",
+      "posterTime": 8
+    },
+    {
+      "folder": "Marketing Videos",
+      "file": "Posted (8-26-26) Would Your Family.mp4",
+      "id": "would-your-family",
+      "title": "Would your family know?",
+      "category": "Brand & marketing",
+      "kind": "Educational video",
+      "description": "A direct-to-camera educational edit with emphasized phrases and readable subtitles.",
+      "posterTime": 4
+    },
+    {
+      "folder": "Marketing Videos",
+      "file": "Posted 8-28-26_The Cost of Dying Without an Estate Plan_M&Y.mp4",
+      "id": "cost-without-estate-plan",
+      "title": "The cost of no estate plan",
+      "category": "Brand & marketing",
+      "kind": "Educational video",
+      "description": "A longer educational social edit with a speaker-led structure and on-screen captions.",
+      "posterTime": 4
+    },
+    {
+      "folder": "Marketing Videos",
+      "file": "Posted 9-8-26_Who Would Care for Your Children_M&Y.mp4",
+      "id": "who-would-care-for-your-children",
+      "title": "Who would care for your children?",
+      "category": "Brand & marketing",
+      "kind": "Educational video",
+      "description": "A question-and-answer edit with conversational framing, headlines, and subtitles.",
+      "posterTime": 4
+    },
+    {
+      "folder": "Personality Videos",
+      "file": "cone-drill-2026-11-22-v1.mp4",
+      "id": "first-step-drills",
+      "title": "First-step drills",
+      "category": "Creator & lifestyle",
+      "kind": "Sports content",
+      "description": "A vertical sports edit with drill footage, title graphics, and on-screen guidance.",
+      "posterTime": 3
+    },
+    {
+      "folder": "Personality Videos",
+      "file": "Nov 27 Option 1.mp4",
+      "id": "get-ready-with-me",
+      "title": "Get ready with me",
+      "category": "Creator & lifestyle",
+      "kind": "Lifestyle reel",
+      "description": "Fashion footage, layered cutouts, and large-format text in a short creator edit.",
+      "posterTime": 2
+    },
+    {
+      "folder": "Personality Videos",
+      "file": "oct 31 V3.mp4",
+      "id": "personal-style",
+      "title": "Personal style / Things worth your time",
+      "category": "Creator & lifestyle",
+      "kind": "Lifestyle reel",
+      "description": "A fashion-focused edit using layered imagery, styled text, and changing compositions.",
+      "posterTime": 2
+    },
+    {
+      "folder": "Personality Videos",
+      "file": "POSTED Nov 13.mp4",
+      "id": "outfit-of-the-day",
+      "title": "Outfit of the day",
+      "category": "Creator & lifestyle",
+      "kind": "Lifestyle reel",
+      "description": "Outfit footage, playful typography, and a vertical composition.",
+      "posterTime": 2
+    }
+  ],
+  "graphics": [
+    {
+      "folder": "Marketing Graphics",
+      "file": "1 (1).png",
+      "id": "best-coffee-ever",
+      "title": "Best coffee ever",
+      "category": "Coffee & product",
+      "description": "Coffee imagery, split-color composition, and a bold typographic headline."
+    },
+    {
+      "folder": "Marketing Graphics",
+      "file": "2 (1).png",
+      "id": "coffee-pairing",
+      "title": "Coffee / A perfect pairing",
+      "category": "Coffee & product",
+      "description": "Paired drinks and a product-focused composition in cream and coffee tones."
+    },
+    {
+      "folder": "Marketing Graphics",
+      "file": "3 (2).png",
+      "id": "coffee-splash",
+      "title": "Coffee / In motion",
+      "category": "Coffee & product",
+      "description": "A drink-centered composition with a splash effect and oversized lettering."
+    },
+    {
+      "folder": "Marketing Graphics",
+      "file": "4 (1).png",
+      "id": "iced-coffee",
+      "title": "Iced coffee",
+      "category": "Coffee & product",
+      "description": "High-contrast lettering and a close-up iced coffee composition."
+    },
+    {
+      "folder": "Marketing Graphics",
+      "file": "sale.png",
+      "id": "number-one-seller",
+      "title": "No. one seller",
+      "category": "Coffee & product",
+      "description": "A promotional graphic with coordinated cream and brown tones."
+    },
+    {
+      "folder": "Marketing Graphics",
+      "file": "1.png",
+      "id": "home-away-from-home",
+      "title": "A home away from home",
+      "category": "Hospitality",
+      "description": "Room imagery, service icons, and a centered headline."
+    },
+    {
+      "folder": "Marketing Graphics",
+      "file": "2.png",
+      "id": "stay-in-comfort",
+      "title": "Stay in comfort",
+      "category": "Hospitality",
+      "description": "Room photography paired with a clear amenities layout."
+    },
+    {
+      "folder": "Marketing Graphics",
+      "file": "3 (1).png",
+      "id": "just-what-you-expected",
+      "title": "Just what you expected",
+      "category": "Hospitality",
+      "description": "Warm room imagery, editorial typography, and a contrasting amenities panel."
+    },
+    {
+      "folder": "Marketing Graphics",
+      "file": "4.png",
+      "id": "why-choose",
+      "title": "Why choose when you can do both",
+      "category": "Hospitality",
+      "description": "A warm palette and a dedicated information column."
+    },
+    {
+      "folder": "Game Pricelist Graphics",
+      "file": "Valorant Page.png",
+      "id": "valorant-points",
+      "title": "Valorant / Points",
+      "category": "Gaming & events",
+      "description": "Character artwork and a structured price table in a portrait layout."
+    },
+    {
+      "folder": "Game Pricelist Graphics",
+      "file": "Call of Duty Page.png",
+      "id": "call-of-duty",
+      "title": "Call of Duty / Mobile",
+      "category": "Gaming & events",
+      "description": "A game-themed composition balancing character imagery and product information."
+    },
+    {
+      "folder": "Game Pricelist Graphics",
+      "file": "Honkai_ Star Rail page.png",
+      "id": "honkai-star-rail",
+      "title": "Honkai / Star Rail",
+      "category": "Gaming & events",
+      "description": "A multi-column product table integrated with character artwork and strong headings."
+    },
+    {
+      "folder": "Game Pricelist Graphics",
+      "file": "Honor of Kings page.png",
+      "id": "honor-of-kings",
+      "title": "Honor of Kings",
+      "category": "Gaming & events",
+      "description": "A promotional layout with clear pricing hierarchy and a full-height composition."
+    },
+    {
+      "folder": "Game Pricelist Graphics",
+      "file": "3.png",
+      "id": "one-piece-night",
+      "title": "One Piece / Night",
+      "category": "Gaming & events",
+      "description": "An event poster with bold yellow accents and a prominent central title."
+    }
+  ]
+}
